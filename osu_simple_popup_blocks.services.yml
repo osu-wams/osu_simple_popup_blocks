@@ -1,0 +1,6 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  Drupal\osu_simple_popup_blocks\Hook\OsuSPBHooks: {}
